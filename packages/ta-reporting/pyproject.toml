@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-reporting"
+version = "0.1.0"
+description = "HTML Section renderers and report generation"
+requires-python = ">=3.10"
+dependencies = [
+    "ta-core",
+    "ta-analysis",
+    "playwright",
+    "jinja2",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_reporting"]

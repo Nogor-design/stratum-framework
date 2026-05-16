@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-web"
+version = "0.1.0"
+description = "Flask UI and Market Data Dashboard"
+requires-python = ">=3.10"
+dependencies = [
+    "ta-core",
+    "ta-analysis",
+    "flask",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_web"]

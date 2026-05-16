@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-core"
+version = "0.1.0"
+description = "Core domain models, parsers, and data ingestion for TA Foundation"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "pyyaml",
+    "pydantic>=2.0",
+    "pytz",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_core"]

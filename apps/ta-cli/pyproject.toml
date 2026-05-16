@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-cli"
+version = "0.1.0"
+description = "Unified CLI for TA Foundation"
+requires-python = ">=3.10"
+dependencies = [
+    "ta-core",
+    "ta-analysis",
+    "ta-reporting",
+    "ta-execution",
+    "ta-agents",
+    "ta-web",
+    "click",
+]
+
+[project.scripts]
+ta = "ta_cli.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_cli"]

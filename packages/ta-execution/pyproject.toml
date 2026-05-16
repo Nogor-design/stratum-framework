@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-execution"
+version = "0.1.0"
+description = "NinjaTrader 8 Bridge and WebSocket Execution"
+requires-python = ">=3.10"
+dependencies = [
+    "ta-core",
+    "websockets",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_execution"]

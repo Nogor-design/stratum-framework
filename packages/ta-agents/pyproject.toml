@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-agents"
+version = "0.1.0"
+description = "Agentic Research Program (Phase A-D)"
+requires-python = ">=3.10"
+dependencies = [
+    "ta-core",
+    "ta-analysis",
+    "langchain",
+    "langgraph",
+    "langchain-ollama",
+    "langgraph-checkpoint-sqlite",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_agents"]

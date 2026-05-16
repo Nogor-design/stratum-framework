@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ta-analysis"
+version = "0.1.0"
+description = "Heavy analytics and matrix math for TA Foundation"
+requires-python = ">=3.10"
+dependencies = [
+    "ta-core",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "pyarrow",
+    "duckdb",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ta_analysis"]

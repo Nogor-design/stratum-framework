@@ -1,0 +1,18 @@
+[project]
+name = "stratum-framework"
+version = "0.1.0"
+description = "Clean-room monorepo for trading analysis foundation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+workspace = { members = ["packages/*", "apps/*"] }
+
+[tool.uv.sources]
+ta-core = { workspace = true }
+ta-analysis = { workspace = true }
+ta-reporting = { workspace = true }
+ta-execution = { workspace = true }
+ta-agents = { workspace = true }
+ta-web = { workspace = true }
